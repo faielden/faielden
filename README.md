@@ -1,63 +1,43 @@
-<img width="2560" height="640" src="https://github.com/user-attachments/assets/6cd84726-456e-4230-8002-c1eb12ebd537" />
+<img src="./assets/hero.webp" width="100%" alt="faielden. 개발자에서 시작해, 무엇이든 만듭니다. 빛이 드는 방에서 도자기 호랑이 투와 타스하와 클로드가 워크플로우 자동화, 크리에이팅, 마케팅, 게임, 한 사람을 위한 프로그램을 차례로 소개합니다">
 
-<!-- 간단한 자기소개 -->
-<table align="center">
-  <tr>
-    <td valign="top" width="300">
-      👨🏻‍💻
-      Sturdy Builder <br>
-      <img width="16" height="16" src="https://github.com/user-attachments/assets/8c376606-7e82-4095-a398-5c3b44682d6a" />
-      Claude Code Orchestrator <br>
-      💡
-      UX Improver
-    </td>
-    <td valign="top" width="300">
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=Next.js&logoColor=white"> <img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=React&logoColor=black"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-      <br>
-      <img src="https://img.shields.io/badge/React Hook Form-EC5990?style=flat-square&logo=react-hook-form&logoColor=white"> <img src="https://img.shields.io/badge/zod-3E67B1?style=flat-square&logo=zod&logoColor=white">
-      <br>
-      <img src="https://img.shields.io/badge/TanStack Query-FF4154?style=flat-square&logo=reactquery&logoColor=white"> <img src="https://img.shields.io/badge/Zustand-4a2c2a?style=flat-square&logo=zustand&logoColor=white">
-      <br>
-      <img src="https://img.shields.io/badge/CSS3-663399?style=flat-square&logo=css&logoColor=white"> <img src="https://img.shields.io/badge/Tailwind CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"> <img src="https://img.shields.io/badge/shadcn/ui-000?style=flat-square&logo=shadcnui&logoColor=white"> <img src="https://img.shields.io/badge/MUI-007fff?style=flat-square&logo=mui&logoColor=white">
-      <br>
-      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white">
-      <br>
-      <img src="https://img.shields.io/badge/GitHub Actions-2088FF?style=flat-square&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/EC2-F68536?style=flat-square&logo=amazon&logoColor=white"> <img src="https://img.shields.io/badge/docker compose-1D63ED?style=flat-square&logo=docker&logoColor=white">
-      <br>
-      <img src="https://img.shields.io/badge/Claude Code-D97757?style=flat-square&logo=claude&logoColor=white"> <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white">
-    </td>
-  </tr>
+# 개발자에서 시작해, 무엇이든 만듭니다
+
+화면을 만들던 사람이 에이전트와 일하기 시작하자, 만들 수 있는 것의 경계가 사라졌습니다.<br>
+필요한 것이 코드든 영상이든 게임이든, 떠올린 것을 끝까지 완성합니다.
+
+<table>
+<tr><td><b>워크플로우 자동화</b></td><td>요청 처리부터 코드 품질, 승인까지 에이전트가 이어서 돌리는 작업 흐름</td></tr>
+<tr><td><b>크리에이팅</b></td><td>3D 캐릭터와 영상, 디자인. 위의 배너도 에이전트와 함께 만든 3D 장면입니다</td></tr>
+<tr><td><b>마케팅</b></td><td>랜딩 페이지와 소개 자료, 릴스까지 만든 것을 알리는 일</td></tr>
+<tr><td><b>게임</b></td><td>브라우저에서 바로 하는 3D 승부차기. 친구에게 링크를 보내 1:1로 겨룹니다</td></tr>
+<tr><td><b>한 사람을 위한 프로그램</b></td><td>제 작업 방식에 맞춰 <a href="https://github.com/pingdotgg/t3code">T3 Code</a>를 고쳐 만든 에이전트 앱, 엘덴과 구사</td></tr>
 </table>
 
----
+## 만든 것
 
-<div align="center">
-
-### LINKS
-
-</div>
-
-<table align="center">
-  <tr>
-    <td align="center" width="200">
-      <a href="https://www.cafe-masters.com/" target="_blank" rel="noopener noreferrer">
-        <img src="https://github.com/user-attachments/assets/f86618a0-26f1-4f6c-9f7f-c6ad49429018" width="100" /><br />
-        <sub><b>Cafe Masters</b></sub>
-      </a>
-    </td>
-    <td align="center" width="200">
-        <img src="https://res.cloudinary.com/dbvzbdffi/image/upload/v1757476448/meet-transp_bzaqdm.avif" width="100" /><br />
-        <sub><b>Meet Meet</b></sub>
-    </td>
-    <td align="center" width="200">
-      <img src="https://github.com/user-attachments/assets/bd58dcc9-8d91-4364-980d-e578aa8c2b18" width="70" /><br />
-      <sub><b>EZBIT</b></sub>
-    </td>
-  </tr>
+<!-- 작품 하나에 <tr> 하나. 분류 순서: 웹 서비스, 응용프로그램, 모바일 앱, 자동화 도구, 스킬, 게임, 콘텐츠. 작품이 생긴 분류만 넣는다 -->
+<table>
+<tr>
+  <td><b>웹 서비스</b></td>
+  <td><a href="https://www.cafe-masters.com/"><img src="https://github.com/user-attachments/assets/f86618a0-26f1-4f6c-9f7f-c6ad49429018" height="92" align="left" alt=""></a><a href="https://www.cafe-masters.com/"><b>Cafe Masters</b></a><br>지금 있는 카페에서 카드팩을 뜯으면 나만의 카드가 나옵니다.<br>뽑은 카드는 컬렉션에 모으고, 카페는 지도에서 찾아봅니다.</td>
+</tr>
+<tr>
+  <td><b>응용프로그램</b></td>
+  <td><a href="https://github.com/faielden/claude-code-harness-cheatsheet"><b>Harness Cheatsheet</b></a><br>클로드 코드의 스킬, 커맨드, 에이전트를 한눈에 보는 VS Code 확장</td>
+</tr>
+<tr>
+  <td><b>스킬</b></td>
+  <td><a href="https://github.com/faielden/fit-checker"><b>FIT CHECKER</b></a><br>채용 공고와 지원자가 얼마나 맞는지 클로드 코드가 분석해 리포트로 만듭니다</td>
+</tr>
 </table>
 
-<div align="center" style="margin-top: 15px;">
-  <a href="https://www.linkedin.com/in/%EC%B0%BD%EC%9A%B1-%EC%9D%B4-0b7800383" style="text-decoration: none; margin: 0 8px;">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-</div>
+## 손에 익은 도구
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-0d1530?style=flat-square&logo=claude&logoColor=d97757) ![Next.js](https://img.shields.io/badge/Next.js-0d1530?style=flat-square&logo=nextdotjs&logoColor=8fb4ff) ![React](https://img.shields.io/badge/React-0d1530?style=flat-square&logo=react&logoColor=8fb4ff) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1530?style=flat-square&logo=typescript&logoColor=8fb4ff) ![TanStack Query](https://img.shields.io/badge/TanStack_Query-0d1530?style=flat-square&logo=reactquery&logoColor=8fb4ff) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d1530?style=flat-square&logo=tailwindcss&logoColor=8fb4ff) ![Supabase](https://img.shields.io/badge/Supabase-0d1530?style=flat-square&logo=supabase&logoColor=8fb4ff) ![Docker](https://img.shields.io/badge/Docker-0d1530?style=flat-square&logo=docker&logoColor=8fb4ff) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1530?style=flat-square&logo=githubactions&logoColor=8fb4ff)
+
+**에이전트와 함께 쓰는 도구**<br>
+![three.js](https://img.shields.io/badge/three.js-0d1530?style=flat-square&logo=threedotjs&logoColor=d97757) ![Blender](https://img.shields.io/badge/Blender-0d1530?style=flat-square&logo=blender&logoColor=d97757)
+
+<sub><b>faielden</b>은 만주어 <b>fai elden</b>, '창으로 드는 빛'에서 따온 이름입니다. 배너의 호랑이는 '불 호랑이'라는 뜻의 투와 타스하입니다.</sub>
+
+[LinkedIn](https://www.linkedin.com/in/%EC%B0%BD%EC%9A%B1-%EC%9D%B4-0b7800383)에서 이야기 나눠요.
