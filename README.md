@@ -38,6 +38,6 @@
 **에이전트와 함께 쓰는 도구**<br>
 ![three.js](https://img.shields.io/badge/three.js-0d1530?style=flat-square&logo=threedotjs&logoColor=d97757) ![Blender](https://img.shields.io/badge/Blender-0d1530?style=flat-square&logo=blender&logoColor=d97757)
 
-<sub><b>faielden</b>은 만주어 <b>fai elden</b>, '창으로 드는 빛'에서 따온 이름입니다. 배너의 호랑이는 '불 호랑이'라는 뜻의 투와 타스하입니다.</sub>
+<sub><b>faielden</b>은 만주어 <b>fai elden</b>, '창으로 드는 빛'에서 따온 이름입니다.</sub>
 
-[LinkedIn](https://www.linkedin.com/in/%EC%B0%BD%EC%9A%B1-%EC%9D%B4-0b7800383)에서 이야기 나눠요.
+### [LinkedIn](https://www.linkedin.com/in/%EC%B0%BD%EC%9A%B1-%EC%9D%B4-0b7800383)에서 얘기해요!
